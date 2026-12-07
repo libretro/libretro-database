@@ -220,6 +220,12 @@ game (
 	rom ( name "geartowns/fmtownsux/fmt_dos_a.rom" size 524288 crc 22270E9F md5 03c8fac9a5f5f5f35fb5de5a5d0d018f sha1 a7e97b25ff72b14121146137db8b45d6c66af2ae )
 	rom ( name "geartowns/fmtownsux/fmt_sys_a.rom" size 262144 crc 92F3FA67 md5 90b5e01d42aaa93e8f4503a5e94e120b sha1 be21404098b23465d24c4201a81c96ac01aff7ab )
 
+	comment "Funtech - Super A'Can"
+	rom ( name "supracan/internal_68k.bin" size 4096 crc 8D575662 md5 53c4343e062bb3b337370bbb58e64d16 sha1 a8e75633662978d0a885f16a4ed0f898f278a10a )
+	rom ( name "supracan/internal_6502_1.bin" size 8192 crc FC9FB05F md5 c5bab9c8148578cda8a7bc6098e7fb52 sha1 8bf17bf311afeb9974bee058ba63eef5e8b6f5c1 )
+	rom ( name "supracan/internal_6502_2.bin" size 8192 crc BF950AB7 md5 3938e12dae1845046b3f2fa023a6a56a sha1 ab8f15506308b89d2f8ef01b88aa2595d4e1e779 )
+	rom ( name "supracan/umc6650.bin" size 16 crc 0BA78597 md5 9172d579799db373cab42638e9bc01d3 sha1 f94805457976d60b91e8df18f9f49cccec77be78 )
+
 	comment "Galaksija"
 	rom ( name "galaksija/CHRGEN.BIN" size 2048 crc FD77B6D2 md5 ecae5c55d75a2fe0871d0ebd95663628 sha1 cc73b0386b84383b4841e58a1c328cb67b0121d8 )
 	rom ( name "galaksija/ROM1.BIN" size 4096 crc E6853BC1 md5 c7ce14d6a81062db862f3ce5afedcfb6 sha1 aea7a4c0c7ffe1f212f7b9faecfd728862ac6904 )
@@ -245,6 +251,7 @@ game (
 	rom ( name squirreljme.jar size 4700395 crc C3E532D3 md5 cf849d4b36cd8b7782de7887d318182a sha1 6933bbe1fc29f58581a7f64f859f756db9ef78a7 )
 	rom ( name freej2me_plus-lr.jar size 1219093 crc 420BD413 md5 09f67f38fd7c8da7a46e9fced6bf6e3f sha1 a3ae578e02fef51016d26664069f02e0d676891a )
 	rom ( name squirreljme-0.3.0-test.jar size 3396757 crc 4DC720CC md5 39808674963ed8e7cf42553e6c3e3bc7 sha1 600cf0440594b0c69339ba4b626a47288b342d77 )
+	rom ( name squirreljme-test.jar size 3396757 crc 4DC720CC md5 39808674963ed8e7cf42553e6c3e3bc7 sha1 600cf0440594b0c69339ba4b626a47288b342d77 )
 
 	comment "MacII"
 	rom ( name MacII.ROM size 262144 crc 4DF6D054 md5 66223be1497460f1e60885eeb35e03cc sha1 db6b504744281369794e26ba71a6e385cf6227fa )
@@ -286,6 +293,7 @@ game (
 	rom ( name "xemu/Chihiro/pc20_g24lc64.bin" size 8192 crc 7742AB62 md5 bf1cf24f8549137c0b1ad0fa61473c7e sha1 82dad6e2a75bab4a4840dc6939462f1fb9b95101 )
 	rom ( name "xemu/mcpx_1.0.bin" size 512 crc 0B07D1F1 md5 d49c52a4102f6df7bcf8d0617ac475ed sha1 5d270675b54eb8071b480e42d22a3015ac211cef )
 	rom ( name "xemu/Complex_4627v1.03.bin" size 1048576 crc 1DBB7B59 md5 39cee882148a87f93cb440b99dde3ceb sha1 3944392c954cfb176d4210544e88353b3c5d36b1 )
+	rom ( name "xemu/Chihiro/ver1305.bin" size 2097152 crc A738EA1C md5 284c29e927164692f4884563859319d5 sha1 45d94d0c39be1cb3db9fab6610a88a550adda4e9 )
 
 	comment "NEC - PC Engine - TurboGrafx 16 - SuperGrafx"
 	rom ( name gecard.pce size 32768 crc 51A12D90 md5 6d2cb14fc3e1f65ceb135633d1694122 sha1 014881a959e045e00f4db8f52955200865d40280 )
@@ -336,6 +344,7 @@ game (
 	rom ( name dmg_boot.bin size 256 crc 59C8598E md5 32fbbd84168d3482956eb3c5051637f5 sha1 4ed31ec6b0b175bb109c0eb5fd3d193da823339f )
 	rom ( name gb_bios.bin size 256 crc 59C8598E md5 32fbbd84168d3482956eb3c5051637f5 sha1 4ed31ec6b0b175bb109c0eb5fd3d193da823339f )
 	rom ( name dmg_rom.bin size 256 crc 59C8598E md5 32fbbd84168d3482956eb3c5051637f5 sha1 4ed31ec6b0b175bb109c0eb5fd3d193da823339f )
+	rom ( name dmg0_rom.bin size 256 crc C2F5CC97 md5 a8f84a0ac44da5d3f0ee19f9cea80a8c sha1 8bd501e31921e9601788316dbd3ce9833a97bcbc )
 
 	comment "Nintendo - Game Boy Advance"
 	rom ( name gba_bios.bin size 16384 crc 81977335 md5 a860e8c0b6d573d191e4ec7db1b1e4f6 sha1 300c20df6731a33952ded8c436f7f186d25d3492 )
@@ -344,6 +353,8 @@ game (
 	rom ( name cgb_boot.bin size 2304 crc 41884E46 md5 dbfce9db9deaa2567f6a84fde55f9680 sha1 1293d68bf9643bc4f36954c1e80e38f39864528d )
 	rom ( name gbc_bios.bin size 2304 crc 41884E46 md5 dbfce9db9deaa2567f6a84fde55f9680 sha1 1293d68bf9643bc4f36954c1e80e38f39864528d )
 	rom ( name cgb_bios.bin size 2304 crc 41884E46 md5 dbfce9db9deaa2567f6a84fde55f9680 sha1 1293d68bf9643bc4f36954c1e80e38f39864528d )
+	rom ( name cgb0_boot.bin size 2304 crc E8EF5318 md5 7c773f3c0b01cb73bca8e83227287b7f sha1 df5a0d2d49de38fbd31cc2aab8e62c8550e655c0 )
+	rom ( name cgb_agb_boot.bin size 2304 crc E082C15A md5 8e29ae4f331830d54ae764f3e10cebae sha1 4ed1d95c9c682a78698f235ce9e9bb3b62bccf9f )
 
 	comment "Nintendo - GameCube"
 	rom ( name gc-dvd-20010608.bin size 131072 crc C047465A md5 561532ad496f644897952d2cef5bb431 sha1 27872c201e87b06a19bf85d36c796ef383f8d52d )
@@ -453,6 +464,9 @@ game (
 
 	comment "Pioneer - LaserActive"
 	rom ( name laseractive_dyw_1322a.bin size 65536 crc 3D6F6ED3 md5 d6ccd1da5c4a1b22c64e6eec899e0daf sha1 b1e48d1f5e494a6cbece61cfca4469dea33fba4b )
+	rom ( name pac-n1.bin size 524288 crc A8CB694C md5 f69f173b251d8bf7649b10a9167a10bf sha1 6973e2593e66fd21627fedccec98d4a364afaaff )
+	rom ( name pac-n10.bin size 524288 crc 01223DD5 md5 f0fb8a4605ac7eefbafd4f2d5a793cc8 sha1 f7412aa822d70a55b2ff3d7095137263dc54f6b6 )
+	rom ( name pce-lp1.bin size 524288 crc 76116A02 md5 761fea207d0eafd4cfd78da7c44cac88 sha1 c1b9202cbe072db12114b223a9ba5374b30718fb )
 
 	comment "Sega - 32X"
 	rom ( name 32X_G_BIOS.bin size 256 crc 5C12EAE8 md5 6a5433f6a132a2b683635819a6dcf085 sha1 dbebd76a448447cb6e524ac3cb0fd19fc065d944 )
