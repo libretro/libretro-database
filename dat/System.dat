@@ -82,6 +82,7 @@ game (
 	rom ( name "[BIOS] Atari Jaguar CD (World).j64" size 262144 crc 687068D5 md5 77cd95c7ad06a39f4c59995094aa10f9 sha1 73883e7a6e9b132452436f7ab1aeaeb0776428e5 )
 	rom ( name "[BIOS] Atari Jaguar Developer CD (World).j64" size 262144 crc 55A0669C md5 578de34498cb9a40c5368b6f5ca80484 sha1 d61b7b5912118f114ef00cf44966a5ef62e455a5 )
 	rom ( name jagboot_m.rom size 131072 crc AE25BDF5 md5 6e844759720226e58d55ecaf33608a13 sha1 af643900fea84234e08b616a6d27f03f0a61db96 )
+	rom ( name jagboot.rom size 131072 crc AE25BDF5 md5 6e844759720226e58d55ecaf33608a13 sha1 af643900fea84234e08b616a6d27f03f0a61db96 )
 
 	comment "Atari - Lynx"
 	rom ( name lynxboot.img size 512 crc 0D973C9D md5 fcd403db69f54290b51035d82f835e7b sha1 e4ed47fae31693e016b081c6bda48da5b70d7ccb )
@@ -181,8 +182,8 @@ game (
 	rom ( name "geartowns/FMT_FNT.ROM" size 262144 crc DD6FD544 md5 b91300e55b70227ce98b59c5f02fa8dd sha1 a216482ea3162f348fcf77fea78e0b2e4288091a )
 	rom ( name "geartowns/FMT_SYS.ROM" size 262144 crc AFE4EBCF md5 86fb6f7280689259f0ca839dd3dd6cde sha1 4cd51de4fca9bd7a3d91d09ad636fa6b47a41df5 )
 	rom ( name "geartowns/fmtmarty.zip" size 1524715 crc 23D8A749 md5 47d639ae07daa23d2b5a198ca3aebcd6 sha1 639fef8ce51774e4e34b7bbb14116ce8a56fa87d )
-	rom ( name "geartowns/fmtmarty/mrom.m36" size 2097152 crc 08A73AF7 md5 2ea2d6e18a6ec4cae998be5599fa69de sha1 ee44bb11ce65086e9a982a375d23b3a50e9c4517 )
-	rom ( name "geartowns/fmtmarty/mrom.m37" size 2097152 crc 2FBC0E41 md5 609d6356ac4b950238339772199266ce sha1 0f2ccf38a5e1b8d96251d66b61a953a3617546b4 )
+	rom ( name "geartowns/fmtmarty/mrom.m36" size 2097152 crc 9C0C060C md5 6618519b2c104cf9b7e71a48381b44a9 sha1 5721c5f9657c570638352fa9acac57fa8d0b94bd )
+	rom ( name "geartowns/fmtmarty/mrom.m37" size 2097152 crc FB66BB56 md5 75a5c7afb4bc8221bab8cf24db417950 sha1 e273b5fa618373bdf7536495cd53c8aac1cce9a5 )
 	rom ( name "geartowns/fmtmarty2/fmt_dic.rom" size 524288 crc 82D1DAA2 md5 8fa4e553f28cfc0c30a0a1e589799942 sha1 7564020dba71deee27184824b84dbbbb7c72aa4e )
 	rom ( name "geartowns/fmtmarty2/fmt_dos.rom" size 524288 crc 112872EE md5 0585b19930d4a7f4c71bcc8a33746588 sha1 57fd146478226f7f215caf63154c763a6d52165e )
 	rom ( name "geartowns/fmtmarty2/fmt_fnt.rom" size 262144 crc DD6FD544 md5 b91300e55b70227ce98b59c5f02fa8dd sha1 a216482ea3162f348fcf77fea78e0b2e4288091a )
@@ -202,15 +203,22 @@ game (
 	rom ( name "geartowns/fmtownsftv/fmt_f20.rom" size 524288 crc 9F55A20C md5 ac0c7021e9bf48ca84b51ab651169a88 sha1 1920711cb66340bb741a760de187de2f76040b8c )
 	rom ( name "geartowns/fmtownsftv/fmt_fnt.rom" size 262144 crc DD6FD544 md5 b91300e55b70227ce98b59c5f02fa8dd sha1 a216482ea3162f348fcf77fea78e0b2e4288091a )
 	rom ( name "geartowns/fmtownsftv/fmt_sys.rom" size 262144 crc AFE4EBCF md5 86fb6f7280689259f0ca839dd3dd6cde sha1 4cd51de4fca9bd7a3d91d09ad636fa6b47a41df5 )
+	rom ( name "geartowns/fmtownsftv/mytownsftv.rom" size 32 crc A961AAE7 md5 8a1fcc2c90b207d194a0f02b3093722e sha1 bba02edafdfaa6fb1b8122f623259a87a555c307 )
 	rom ( name "geartowns/fmtownshr.zip" size 717797 crc 70D3571B md5 5e94d2c67c0adb34f41b69e44c26b6cd sha1 239c1ade320fc7e09e426e80aee8f05deddc5a50 )
 	rom ( name "geartowns/fmtownshr/fmt_dic.rom" size 524288 crc 82D1DAA2 md5 8fa4e553f28cfc0c30a0a1e589799942 sha1 7564020dba71deee27184824b84dbbbb7c72aa4e )
 	rom ( name "geartowns/fmtownshr/fmt_dos.rom" size 524288 crc 112872EE md5 0585b19930d4a7f4c71bcc8a33746588 sha1 57fd146478226f7f215caf63154c763a6d52165e )
 	rom ( name "geartowns/fmtownshr/fmt_fnt.rom" size 262144 crc DD6FD544 md5 b91300e55b70227ce98b59c5f02fa8dd sha1 a216482ea3162f348fcf77fea78e0b2e4288091a )
+	rom ( name "geartowns/fmtownshr/fmthr_sys.rom" size 262144 crc 8AEFF982 md5 ecc8c37735e591a878d750d5976d7f52 sha1 a4ebf2e247a8e15a5f1ff003b657bbe3a67203d8 )
+	rom ( name "geartowns/fmtownshr/mytownshr.rom" size 32 crc C52F0E89 md5 72a96dabf0f9e5fe0bb47b08fa456815 sha1 634d3965606b18a99507f0a520553005661c41ff )
 	rom ( name "geartowns/fmtownsmx.zip" size 937566 crc CC740DC2 md5 b76030ad7ab04ed7b172cbbdf557b677 sha1 da6bfb4149c33b0e77d9923356bb9b4f878dd8a5 )
+	rom ( name "geartowns/fmtownsmx/fmtownsiimxbios.m79" size 2097152 crc F3FC636E md5 2f7d2e474054889bd1e7524f06dd0467 sha1 a35a11ab56b1f11e3f69d70b61648ab83699a2df )
+	rom ( name "geartowns/fmtownsmx/mytownsmx.rom" size 32 crc 16E78766 md5 b49dbab8ab2bfa387bf81ad519ea0cdf sha1 38e8810bee9ee6b54c3999d27f499b89e4a4c33f )
 	rom ( name "geartowns/fmtownsux.zip" size 838046 crc 472AF5D8 md5 443eeab819ebfb9ef39e928aabbb5567 sha1 803023b68b8f8b03a245082d4acddc0e5708c222 )
 	rom ( name "geartowns/fmtownsux/fmt_dic.rom" size 524288 crc 82D1DAA2 md5 8fa4e553f28cfc0c30a0a1e589799942 sha1 7564020dba71deee27184824b84dbbbb7c72aa4e )
 	rom ( name "geartowns/fmtownsux/fmt_fnt.rom" size 262144 crc DD6FD544 md5 b91300e55b70227ce98b59c5f02fa8dd sha1 a216482ea3162f348fcf77fea78e0b2e4288091a )
 	rom ( name "geartowns/fmtownsux/mytownsux.rom" size 32 crc 5CC7E6BC md5 1a15f6c1b58ec7e5f850118610a787a7 sha1 e245f8086df57ce6e48853f0e13525f738e5c4d8 )
+	rom ( name "geartowns/fmtownsux/fmt_dos_a.rom" size 524288 crc 22270E9F md5 03c8fac9a5f5f5f35fb5de5a5d0d018f sha1 a7e97b25ff72b14121146137db8b45d6c66af2ae )
+	rom ( name "geartowns/fmtownsux/fmt_sys_a.rom" size 262144 crc 92F3FA67 md5 90b5e01d42aaa93e8f4503a5e94e120b sha1 be21404098b23465d24c4201a81c96ac01aff7ab )
 
 	comment "Galaksija"
 	rom ( name "galaksija/CHRGEN.BIN" size 2048 crc FD77B6D2 md5 ecae5c55d75a2fe0871d0ebd95663628 sha1 cc73b0386b84383b4841e58a1c328cb67b0121d8 )
@@ -277,6 +285,7 @@ game (
 	rom ( name "xemu/Chihiro/ic10_g24lc64.bin" size 8192 crc CFC5E06F md5 0d6ba29a5005639ac7f4d77b7e58b918 sha1 3ababd4334d8d57abb22dd98bd2d347df39648d9 )
 	rom ( name "xemu/Chihiro/pc20_g24lc64.bin" size 8192 crc 7742AB62 md5 bf1cf24f8549137c0b1ad0fa61473c7e sha1 82dad6e2a75bab4a4840dc6939462f1fb9b95101 )
 	rom ( name "xemu/mcpx_1.0.bin" size 512 crc 0B07D1F1 md5 d49c52a4102f6df7bcf8d0617ac475ed sha1 5d270675b54eb8071b480e42d22a3015ac211cef )
+	rom ( name "xemu/Complex_4627v1.03.bin" size 1048576 crc 1DBB7B59 md5 39cee882148a87f93cb440b99dde3ceb sha1 3944392c954cfb176d4210544e88353b3c5d36b1 )
 
 	comment "NEC - PC Engine - TurboGrafx 16 - SuperGrafx"
 	rom ( name gecard.pce size 32768 crc 51A12D90 md5 6d2cb14fc3e1f65ceb135633d1694122 sha1 014881a959e045e00f4db8f52955200865d40280 )
