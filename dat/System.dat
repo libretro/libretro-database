@@ -59,6 +59,9 @@ game (
 	rom ( name "fbneo/spec128.zip" size 25489 crc 705F7138 md5 1a524bfa489cec90c941e6587d553a56 sha1 b88619a845cbba8bc04ad396e99a02aa6d2da7c1 )
 	rom ( name "fbneo/spectrum.zip" size 12432 crc EEA59503 md5 4698414be3369fff17bf6d3111734c6c sha1 9428d8b7c6d4db78f00a58915dccdf33f3b5d98b )
 	rom ( name "fbneo/spec1282a.zip" size 41653 crc B952CBE2 md5 b2fed9c6a9e54af7d90b6f2b3516fcf9 sha1 d3a94d7a098a0cad5f49cf19a74ed1f9138a20f7 )
+	rom ( name "odin/mie.zip" size 725 crc E185C03F md5 e95415b161121bef35ade12367138c63 sha1 00f43f5bf58dd79135565d52c4eea7e314ebc810 )
+	rom ( name "sm2-emu/games.xml" size 326528 crc 4E53269D md5 312d87a97c2ddefbf2452df0a3791e03 sha1 e21c396bf7eb540ede7b7c76dd44c0fea8a6d630 )
+	rom ( name irrmaze.zip size 5067452 crc 36D7684F md5 0e369df30a70e45547cef9e4078dc511 sha1 0a8aa300042cdc8fdeb825ddaa840b59fad63f92 )
 
 	comment "Atari - 400-800"
 	rom ( name ATARIBAS.ROM size 8192 crc 7D684184 md5 0bac0c6a50104045d902df4503a4c30b sha1 3693c9cb9bf3b41bae1150f7a8264992468fc8c0 )
@@ -75,17 +78,29 @@ game (
 	rom ( name "7800 BIOS (E).rom" size 16384 crc D5B61170 md5 397bb566584be7b9764e7a68974c4263 sha1 5a140136a16d1d83e4ff32a19409ca376a8df874 )
 	rom ( name "7800 BIOS (U).rom" size 4096 crc 5D13730C md5 0763f1ffb006ddbe32e52d497ee848ae sha1 d9d134bb6b36907c615a594cc7688f7bfcef5b43 )
 
+	comment "Atari - Jaguar"
+	rom ( name "[BIOS] Atari Jaguar CD (World).j64" size 262144 crc 687068D5 md5 77cd95c7ad06a39f4c59995094aa10f9 sha1 73883e7a6e9b132452436f7ab1aeaeb0776428e5 )
+	rom ( name "[BIOS] Atari Jaguar Developer CD (World).j64" size 262144 crc 55A0669C md5 578de34498cb9a40c5368b6f5ca80484 sha1 d61b7b5912118f114ef00cf44966a5ef62e455a5 )
+
 	comment "Atari - Lynx"
 	rom ( name lynxboot.img size 512 crc 0D973C9D md5 fcd403db69f54290b51035d82f835e7b sha1 e4ed47fae31693e016b081c6bda48da5b70d7ccb )
 
 	comment "Atari - ST"
 	rom ( name tos.img size 196608 crc D3C32283 md5 c1c57ce48e8ee4135885cee9e63a68a2 sha1 735793fdba07fe8d5295caa03484f6ef3de931f5 )
 
+	comment "BBK - Electronic Dictionary"
+	rom ( name "BBKEmu/A4980/8.BIN" size 2097152 crc 64CFE419 md5 ddfc001a6859d63ed46368ea7fe9f20c sha1 062067e6d661c3d3e10d910435be4a59db1bee9f )
+	rom ( name "BBKEmu/A4980/E.BIN" size 2097152 crc F12A8D35 md5 72a16fd0d2453108321edc65cd347c77 sha1 b486b6eda5cd7e79bb5605d1fbe36eb88bfc6724 )
+
 	comment "Coleco - ColecoVision"
 	rom ( name colecovision.rom size 8192 crc 3AA93EF3 md5 2c66f5911e5b42b8ebe113403548eee7 sha1 45bedc4cbdeac66c7df59e9e599195c778d86a92 )
 	rom ( name BIOS.col size 8192 crc 3AA93EF3 md5 2c66f5911e5b42b8ebe113403548eee7 sha1 45bedc4cbdeac66c7df59e9e599195c778d86a92 )
 	rom ( name bioscv.rom size 2048 crc C3C590C6 md5 3b1ef759d8e3fb4071582efd33dd05f9 sha1 5ac620c529e4965efb5560fe824854a44c983757 )
 	rom ( name coleco.rom size 8192 crc 3AA93EF3 md5 2c66f5911e5b42b8ebe113403548eee7 sha1 45bedc4cbdeac66c7df59e9e599195c778d86a92 )
+	rom ( name writer.rom size 32768 crc 58D86A2A md5 4fe4f6800076ea3d897d4285653447bd sha1 d4aec4efe1431e56fe52d83baf9118542c525255 )
+
+	comment "Commander X16"
+	rom ( name "x16/rom.bin" size 262144 crc EE25B0C7 md5 dba4bfb52a65901682a505f56bf5f921 sha1 5fcf5b992b1c67ebac71254a6b579adde9dae09f )
 
 	comment "Commodore - Amiga"
     rom ( name kick33180.A500 size 262144 crc A6CE1636 md5 85ad74194e87c08904327de1a9443b7a sha1 11f9e62cf299f72184835b7b2a70a16333fc0d88 )
@@ -102,8 +117,8 @@ game (
     rom ( name kick40060.CD32.ext size 524288 crc 87746BE2 md5 bb72565701b1b6faece07d68ea5da639 sha1 5bef3d628ce59cc02a66e6e4ae0da48f60e78f7f )
 
 	comment "Commodore - C128"
-	rom ( name scpu-dos-1.4.bin md5 cda2fcd2e1f0412029383e51dd472095 )
-	rom ( name scpu-dos-2.04.bin md5 b2869f8678b8b274227f35aad26ba509 )
+	rom ( name scpu-dos-1.4.bin size 131072 crc 78008489 md5 cda2fcd2e1f0412029383e51dd472095 sha1 3422a7735f0f959d990ab39512d8815a5d8eab7a )
+	rom ( name scpu-dos-2.04.bin size 131072 crc F4151454 md5 b2869f8678b8b274227f35aad26ba509 sha1 6aa529a7b1b6de53e8979e407a77b4d5657727f5 )
     rom ( name "vice/JiffyDOS_1541-II.bin" size 16384 crc DD409902 md5 1b1e985ea5325a1f46eb7fd9681707bf sha1 b1a5b826304d3df2a27d7163c6a81a532e040d32 )
     rom ( name "vice/JiffyDOS_1571_repl310654.bin" size 32768 crc FE6CAC6D md5 41c6cc528e9515ffd0ed9b180f8467c0 sha1 d4b79b60cf1eaa399d0932200eb7811e00455249 )
     rom ( name "vice/JiffyDOS_1581.bin" size 32768 crc 98873D0F md5 20b6885c6dc2d42c38754a365b043d71 sha1 65bbf2be7bcd5bdcbff609d6c66471ffb9d04bfe )
@@ -158,6 +173,43 @@ game (
 	rom ( name sl31254.bin size 1024 crc 9C047BA3 md5 da98f4bb3242ab80d76629021bb27585 sha1 8f70d1b74483ba3a37e86cf16c849d601a8c3d2c )
 	rom ( name sl90025.bin size 1024 crc 015C1E38 md5 95d339631d867c8f1d15a5f2ec26069d sha1 759e2ed31fbde4a2d8daf8b9f3e0dffebc90dae2 )
 
+	comment "Fujitsu - FM Towns"
+	rom ( name "geartowns/FMT_DIC.ROM" size 524288 crc 82D1DAA2 md5 8fa4e553f28cfc0c30a0a1e589799942 sha1 7564020dba71deee27184824b84dbbbb7c72aa4e )
+	rom ( name "geartowns/FMT_DOS.ROM" size 524288 crc 112872EE md5 0585b19930d4a7f4c71bcc8a33746588 sha1 57fd146478226f7f215caf63154c763a6d52165e )
+	rom ( name "geartowns/FMT_F20.ROM" size 524288 crc 9F55A20C md5 ac0c7021e9bf48ca84b51ab651169a88 sha1 1920711cb66340bb741a760de187de2f76040b8c )
+	rom ( name "geartowns/FMT_FNT.ROM" size 262144 crc DD6FD544 md5 b91300e55b70227ce98b59c5f02fa8dd sha1 a216482ea3162f348fcf77fea78e0b2e4288091a )
+	rom ( name "geartowns/FMT_SYS.ROM" size 262144 crc AFE4EBCF md5 86fb6f7280689259f0ca839dd3dd6cde sha1 4cd51de4fca9bd7a3d91d09ad636fa6b47a41df5 )
+	rom ( name "geartowns/fmtmarty.zip" size 1524715 crc 23D8A749 md5 47d639ae07daa23d2b5a198ca3aebcd6 sha1 639fef8ce51774e4e34b7bbb14116ce8a56fa87d )
+	rom ( name "geartowns/fmtmarty/mrom.m36" size 2097152 crc 08A73AF7 md5 2ea2d6e18a6ec4cae998be5599fa69de sha1 ee44bb11ce65086e9a982a375d23b3a50e9c4517 )
+	rom ( name "geartowns/fmtmarty/mrom.m37" size 2097152 crc 2FBC0E41 md5 609d6356ac4b950238339772199266ce sha1 0f2ccf38a5e1b8d96251d66b61a953a3617546b4 )
+	rom ( name "geartowns/fmtmarty2/fmt_dic.rom" size 524288 crc 82D1DAA2 md5 8fa4e553f28cfc0c30a0a1e589799942 sha1 7564020dba71deee27184824b84dbbbb7c72aa4e )
+	rom ( name "geartowns/fmtmarty2/fmt_dos.rom" size 524288 crc 112872EE md5 0585b19930d4a7f4c71bcc8a33746588 sha1 57fd146478226f7f215caf63154c763a6d52165e )
+	rom ( name "geartowns/fmtmarty2/fmt_fnt.rom" size 262144 crc DD6FD544 md5 b91300e55b70227ce98b59c5f02fa8dd sha1 a216482ea3162f348fcf77fea78e0b2e4288091a )
+	rom ( name "geartowns/fmtmarty2/fmt_sys.rom" size 262144 crc AFE4EBCF md5 86fb6f7280689259f0ca839dd3dd6cde sha1 4cd51de4fca9bd7a3d91d09ad636fa6b47a41df5 )
+	rom ( name "geartowns/fmtmarty2/mar_ex0.rom" size 524288 crc F67540F6 md5 4f43e0a04fa5eb609ad93d6498fc3ee1 sha1 1611fc4683dab72e56a5d0ee0f757e5878900b31 )
+	rom ( name "geartowns/fmtmarty2/mar_ex1.rom" size 524288 crc 99938A4B md5 62c7f3fe1827af995d0c82c664611954 sha1 167d8ae47312cdaa30b8597144f60f54ce9f74d3 )
+	rom ( name "geartowns/fmtmarty2/mar_ex2.rom" size 524288 crc C6783422 md5 a260bc140b96ee43445ca026d0cb452b sha1 b2ed2ba42b8132d139480484fe116ba7774e1604 )
+	rom ( name "geartowns/fmtmarty2/mar_ex3.rom" size 524288 crc 4AA43E16 md5 655fc5f6f661c6b28c8b877dd2e26ad1 sha1 19b669aa6488bdaf8569e89b1b1067e51246a768 )
+	rom ( name "geartowns/fmtowns.zip" size 655778 crc 2338792B md5 f76521f8e7c5bc104a8614c8aead1192 sha1 8ba3bf533b0b75685f03d8759a7a34c32bfaf896 )
+	rom ( name "geartowns/fmtowns/fmt_dic.rom" size 524288 crc 82D1DAA2 md5 8fa4e553f28cfc0c30a0a1e589799942 sha1 7564020dba71deee27184824b84dbbbb7c72aa4e )
+	rom ( name "geartowns/fmtowns/fmt_dos.rom" size 524288 crc 112872EE md5 0585b19930d4a7f4c71bcc8a33746588 sha1 57fd146478226f7f215caf63154c763a6d52165e )
+	rom ( name "geartowns/fmtowns/fmt_fnt.rom" size 262144 crc DD6FD544 md5 b91300e55b70227ce98b59c5f02fa8dd sha1 a216482ea3162f348fcf77fea78e0b2e4288091a )
+	rom ( name "geartowns/fmtowns/fmt_sys.rom" size 262144 crc AFE4EBCF md5 86fb6f7280689259f0ca839dd3dd6cde sha1 4cd51de4fca9bd7a3d91d09ad636fa6b47a41df5 )
+	rom ( name "geartowns/fmtownsftv.zip" size 935345 crc A5A3E38B md5 a15964726d9ce9625a843282ef7619ca sha1 027ac214a55fc808a9e76302d62542cd7e3ddc69 )
+	rom ( name "geartowns/fmtownsftv/fmt_dic.rom" size 524288 crc 82D1DAA2 md5 8fa4e553f28cfc0c30a0a1e589799942 sha1 7564020dba71deee27184824b84dbbbb7c72aa4e )
+	rom ( name "geartowns/fmtownsftv/fmt_dos.rom" size 524288 crc 112872EE md5 0585b19930d4a7f4c71bcc8a33746588 sha1 57fd146478226f7f215caf63154c763a6d52165e )
+	rom ( name "geartowns/fmtownsftv/fmt_f20.rom" size 524288 crc 9F55A20C md5 ac0c7021e9bf48ca84b51ab651169a88 sha1 1920711cb66340bb741a760de187de2f76040b8c )
+	rom ( name "geartowns/fmtownsftv/fmt_fnt.rom" size 262144 crc DD6FD544 md5 b91300e55b70227ce98b59c5f02fa8dd sha1 a216482ea3162f348fcf77fea78e0b2e4288091a )
+	rom ( name "geartowns/fmtownsftv/fmt_sys.rom" size 262144 crc AFE4EBCF md5 86fb6f7280689259f0ca839dd3dd6cde sha1 4cd51de4fca9bd7a3d91d09ad636fa6b47a41df5 )
+	rom ( name "geartowns/fmtownshr.zip" size 717797 crc 70D3571B md5 5e94d2c67c0adb34f41b69e44c26b6cd sha1 239c1ade320fc7e09e426e80aee8f05deddc5a50 )
+	rom ( name "geartowns/fmtownshr/fmt_dic.rom" size 524288 crc 82D1DAA2 md5 8fa4e553f28cfc0c30a0a1e589799942 sha1 7564020dba71deee27184824b84dbbbb7c72aa4e )
+	rom ( name "geartowns/fmtownshr/fmt_dos.rom" size 524288 crc 112872EE md5 0585b19930d4a7f4c71bcc8a33746588 sha1 57fd146478226f7f215caf63154c763a6d52165e )
+	rom ( name "geartowns/fmtownshr/fmt_fnt.rom" size 262144 crc DD6FD544 md5 b91300e55b70227ce98b59c5f02fa8dd sha1 a216482ea3162f348fcf77fea78e0b2e4288091a )
+	rom ( name "geartowns/fmtownsmx.zip" size 937566 crc CC740DC2 md5 b76030ad7ab04ed7b172cbbdf557b677 sha1 da6bfb4149c33b0e77d9923356bb9b4f878dd8a5 )
+	rom ( name "geartowns/fmtownsux.zip" size 838046 crc 472AF5D8 md5 443eeab819ebfb9ef39e928aabbb5567 sha1 803023b68b8f8b03a245082d4acddc0e5708c222 )
+	rom ( name "geartowns/fmtownsux/fmt_dic.rom" size 524288 crc 82D1DAA2 md5 8fa4e553f28cfc0c30a0a1e589799942 sha1 7564020dba71deee27184824b84dbbbb7c72aa4e )
+	rom ( name "geartowns/fmtownsux/fmt_fnt.rom" size 262144 crc DD6FD544 md5 b91300e55b70227ce98b59c5f02fa8dd sha1 a216482ea3162f348fcf77fea78e0b2e4288091a )
+
 	comment "Galaksija"
 	rom ( name "galaksija/CHRGEN.BIN" size 2048 crc FD77B6D2 md5 ecae5c55d75a2fe0871d0ebd95663628 sha1 cc73b0386b84383b4841e58a1c328cb67b0121d8 )
 	rom ( name "galaksija/ROM1.BIN" size 4096 crc E6853BC1 md5 c7ce14d6a81062db862f3ce5afedcfb6 sha1 aea7a4c0c7ffe1f212f7b9faecfd728862ac6904 )
@@ -165,6 +217,9 @@ game (
 
 	comment "Id Software - Doom"
 	rom ( name prboom.wad size 143312 crc A5751B99 md5 72ae1b47820fcc93cc0df9c428d0face sha1 5f4aed208301449c2e9514edfd325fe9dead76fa )
+
+	comment "Id Software - Doom 3"
+	rom ( name "boom3/pak399.pk4" size 27133160 crc 3CFF964A md5 1f1dd4e66e3b3c4797d85d4045625159 sha1 0c22420a8c271a36f3aa0663e4f812ca0dd11f51 )
 
 	comment "J2ME"
 	rom ( name freej2me-lr.jar size 552042 crc 96A1BABF md5 ccd92e7156ce2f0ce14c88ffb68a16eb sha1 fb231192894e2fd17a5799fbbdf86a4696951bce )
@@ -178,6 +233,8 @@ game (
 	rom ( name squirreljme-slow-test.jar size 15181774 crc 1690BA5C md5 8e98b0c8e5c96c191a8b2a9d29d0454b sha1 8a2ddc37df2366d4e205e9904cd8bac22db2afd5 )
 	rom ( name squirreljme-slow.jar size 15181774 crc 1690BA5C md5 8e98b0c8e5c96c191a8b2a9d29d0454b sha1 8a2ddc37df2366d4e205e9904cd8bac22db2afd5 )
 	rom ( name squirreljme.jar size 4700395 crc C3E532D3 md5 cf849d4b36cd8b7782de7887d318182a sha1 6933bbe1fc29f58581a7f64f859f756db9ef78a7 )
+	rom ( name freej2me_plus-lr.jar size 1219093 crc 420BD413 md5 09f67f38fd7c8da7a46e9fced6bf6e3f sha1 a3ae578e02fef51016d26664069f02e0d676891a )
+	rom ( name squirreljme-0.3.0-test.jar size 3396757 crc 4DC720CC md5 39808674963ed8e7cf42553e6c3e3bc7 sha1 600cf0440594b0c69339ba4b626a47288b342d77 )
 
 	comment "MacII"
     rom ( name MacII.ROM size 262144 crc 4DF6D054 md5 66223be1497460f1e60885eeb35e03cc sha1 db6b504744281369794e26ba71a6e385cf6227fa )
@@ -210,6 +267,13 @@ game (
 	rom ( name RS232.ROM size 16640 crc AB6874F8 md5 279efd1eae0d358eecd4edc7d9adedf3 sha1 7aec0134ad6a5177f4056fcb6047083e8e00529b )
 	rom ( name "Databases/msxromdb.xml" size 930986 crc ED4C6720 md5 c0a94965701431e0df29949189e424dd sha1 573aa830b7bef4452808b40df883469907db2fed )
 	rom ( name "Machines/Shared Roms/MSX.rom" size 32768 crc A317E6B4 md5 364a1a579fe5cb8dba54519bcfcdac0d sha1 e998f0c441f4f1800ef44e42cd1659150206cf79 )
+
+	comment "Microsoft - Xbox"
+	rom ( name "xemu/Chihiro/chihiro_xbox_bios.bin" size 524288 crc 66232714 md5 4bbbda157dcf922619da1046df10e216 sha1 b700b0041af8f84835e45d1d1250247bf7077188 )
+	rom ( name "xemu/Chihiro/fpr21042_m29w160et.bin" size 2097152 crc A4FCAB0B md5 afacfb61877401f1611998d2b590dffd sha1 a13cf9c5cdfe8605d82150b7573652f419b30197 )
+	rom ( name "xemu/Chihiro/ic11_24lc024.bin" size 128 crc 8DC8374E md5 2b51c63d9caec283a61a4b90a2ac7c0c sha1 cc03a0650bfac4bf6cb66e414bbef121cba53efe )
+	rom ( name "xemu/Chihiro/pc20_g24lc64.bin" size 8192 crc 7742AB62 md5 bf1cf24f8549137c0b1ad0fa61473c7e sha1 82dad6e2a75bab4a4840dc6939462f1fb9b95101 )
+	rom ( name "xemu/mcpx_1.0.bin" size 512 crc 0B07D1F1 md5 d49c52a4102f6df7bcf8d0617ac475ed sha1 5d270675b54eb8071b480e42d22a3015ac211cef )
 
 	comment "NEC - PC Engine - TurboGrafx 16 - SuperGrafx"
 	rom ( name gecard.pce size 32768 crc 51A12D90 md5 6d2cb14fc3e1f65ceb135633d1694122 sha1 014881a959e045e00f4db8f52955200865d40280 )
@@ -302,6 +366,7 @@ game (
 
 	comment "Nintendo - Nintendo Entertainment System"
 	rom ( name NstDatabase.xml size 1009534 crc EBB2196C md5 7bfe8c0540ed4bd6a0f1e2a0f0118ced sha1 26322f182540211e9b5e3647675b7c593706ae2b )
+	rom ( name nes.pal size 192 crc 76F51D6B md5 aaf3666e4ed478e2964b46d6a7aa27ad sha1 37027d92e1015b82a7dc5c43e9f1649a961577ab )
 
 	comment "Nintendo - Pokemon Mini"
 	rom ( name bios.min size 4096 crc AED3C14D md5 1e4fb124a3a886865acb574f388c803d sha1 daad4113713ed776fbd47727762bca81ba74915f )
@@ -348,11 +413,6 @@ game (
 	rom ( name st018.data.rom size 32768 crc B5255459 md5 49c898b60d0f15e90d0ba780dd12f366 sha1 b19c0f8f207d62fdabf4bf71442826063bccc626 )
 	rom ( name st018.program.rom size 131072 crc F73D5E10 md5 dda40ccd57390c96e49d30a041f9a9e7 sha1 388e3721b94cd074d6ba0eca8616523d2118a6c3 )
 
-	comment "Phillips - Videopac+"
-	rom ( name c52.bin size 1024 crc A318E8D6 md5 f1071cdb0b6b10dde94d3bc8a6146387 sha1 a6120aed50831c9c0d95dbdf707820f601d9452e )
-	rom ( name g7400.bin size 1024 crc E20A9F41 md5 c500ff71236068e0dc0d0603d265ae76 sha1 5130243429b40b01a14e1304d0394b8459a6fbae )
-	rom ( name jopac.bin size 1024 crc 11647CA5 md5 279008e4a0db2dc5f1c048853b033828 sha1 54b8d2c1317628de51a85fc1c424423a986775e4 )
-
 	comment "Philips - CD-i"
 	rom ( name cdi200.rom size 524288 crc 40C4E6B9 md5 2969341396aa61e0143dc2351aaa6ef6 sha1 d961de803c89b3d1902d656ceb9ce7c02dccb40a )
 	rom ( name cdi220b.rom size 524288 crc 279683CA md5 ac0d468be366779c9df633be98da250a sha1 53360a1f21ddac952e95306ced64186a3fc0b93e )
@@ -368,6 +428,14 @@ game (
 	rom ( name palmos41-en-m515.rom size 4194304 crc 6481A088 md5 83cb1d1c76e568b916dc2e7c0bf669f6 sha1 cc4898ee8cae4669fc19e184c5b560c770e731b3 )
 	rom ( name palmos52-en-t3.rom size 16777216 crc 443752F6 md5 a46861541c63b20aba7bf172b0d853e1 sha1 3d4fc4a7c0b86342cab5a7f53b0b77737b48a0d2 )
 	rom ( name palmos60-en-t3.rom size 16777216 crc 25314C62 md5 c2fae3ff41cc4f94be0fdaed1523ea99 sha1 858c62e21d3a42d2e70641d001a46ad44e923614 )
+
+	comment "Pioneer - LaserActive"
+	rom ( name laseractive_dyw_1322a.bin size 65536 crc 3D6F6ED3 md5 d6ccd1da5c4a1b22c64e6eec899e0daf sha1 b1e48d1f5e494a6cbece61cfca4469dea33fba4b )
+
+	comment "Sega - 32X"
+	rom ( name 32X_G_BIOS.bin size 256 crc 5C12EAE8 md5 6a5433f6a132a2b683635819a6dcf085 sha1 dbebd76a448447cb6e524ac3cb0fd19fc065d944 )
+	rom ( name 32X_M_BIOS.bin size 2048 crc DD9C46B8 md5 f88354ec482be09aeccd76a97bb75868 sha1 1e5b0b2441a4979b6966d942b20cc76c413b8c5e )
+	rom ( name 32X_S_BIOS.bin size 1024 crc BFDA1FE5 md5 7f041b6a55cd7423a6c08a219335269e sha1 4103668c1bbd66c5e24558e73d4f3f92061a109a )
 
 	comment "Sega - Dreamcast"
 	rom ( name "dc/dc_boot.bin" size 2097152 crc 89F2B1A1 md5 e10c53c2f8b90bab96ead2d368858623 sha1 8951d1bb219ab2ff8583033d2119c899cc81f18c )
@@ -496,6 +564,7 @@ game (
 	rom ( name "neocd/uni-bioscd.rom" size 524288 crc FF3ABC59 md5 08ca8b2dba6662e8024f9e789711c6fc sha1 5142f205912869b673a71480c5828b1eaed782a8 )
 	rom ( name neocdz.zip size 953078 crc A034E470 md5 66bf2aeb1b870eac603925601e48af82 sha1 29380243b6f6c8e67816cf518a272cc8d932e2b5 )
 	rom ( name "neocd/ng-lo.rom" size 65536 crc E09E253C md5 e255264d85d5765013b1b2fa8109dd53 sha1 2b1c719531dac9bb503f22644e6e4236b91e7cfc )
+	rom ( name neocd.zip size 429431 crc 85E8E171 md5 006a881532f2caffc3fe9fb5593f2ed5 sha1 cef6a6e78989a595700337c15b79155523935333 )
 
 	comment "Sony - PlayStation"
 	rom ( name scph1000.bin size 524288 crc 3B601FC8 md5 239665b1a3dade1b5a52c06338011044 sha1 343883a7b555646da8cee54aadd2795b6e7dd070 )
@@ -597,13 +666,24 @@ game (
 	rom ( name "pcsx2/bios/ps2-0250j-20100415.bin" size 4194304 crc 4E8C160C md5 d3e81e95db25f5a86a7b7474550a2155 sha1 4b5ef16b67e3b523d28ed2406106cb80470a06d0 )
 	rom ( name "pcsx2/resources/GameIndex.yaml" size 1737799 crc 20B4EA53 md5 526291c9c9bae8b184b0e5f4bfa94eb9 sha1 57369df9ca82a460e596cea7835c5a0797dee668 )
 
+	comment "Sony - PlayStation 3"
+	rom ( name PS3UPDAT.PUP size 206126236 crc 24BDB2DB md5 05fe32f5dc8c78acbcd84d36ee7fdc5b sha1 093f8698b54b78dcb701de2043f82639de51d63b )
+
 	comment "Sony - PlayStation Portable"
 	rom ( name "PPSSPP/ppge_atlas.zim" size 666530 crc 7B57FA78 md5 866855cc330b9b95cc69135fb7b41d38 sha1 30a33f3651f8e1b0967a5dfe6ff714baebcce41a )
+
+	comment "Sony - PocketStation"
+	rom ( name pocketstation.bin size 16384 crc 5B91D3E4 md5 0e4712cdf113190a012c5fb415060ec7 sha1 b29a77bd9f91ce72582015ee6f6b6a740f1cc505 )
 
 	comment "Texas Instruments TI-83"
     rom ( name ti83se.rom size 2097152 crc 200DD7D0 md5 c6ff8204c5c81b7be34614dbbd690c8b sha1 8177bc6d5489d575cbfa9a004d097fc08c6f8c86 )
     rom ( name ti83plus.rom size 524288 crc 58F14C79 md5 8011181f810b5ec4e9d6a03f0e14257a sha1 1fddd44d54f3ff12bfb548fcb03ce36b5a4f295a )
     rom ( name ti83.rom size 262144 crc 4BF05697 md5 d4448d09bbfde687c04f9e3310e023ab sha1 ef66dad3e7b2b6a86f326765e7dfd7d1a308ad8f )
+
+	comment "Tiger - Game.com"
+	rom ( name gamecom.zip size 145138 crc 9ED23A12 md5 f2087ed09f7fa8d8856cfafb20dd00dc sha1 e0f5e2eced447abf9948342b2facc40179f0f527 )
+	rom ( name "gamecom/external.bin" size 262144 crc E235A589 md5 813364d4863b1d7b7b8fd6a97a416bcf sha1 97f782e72d738f4d7b861363266bf46b438d9b50 )
+	rom ( name "gamecom/internal.bin" size 4096 crc A0CEC361 md5 f7bcefb6daf923c8e5ea2eb69f619efe sha1 03368237e8fed4a8724f3b4a1596cf4b17c96d33 )
 
 	comment "Videoton - TV Computer"
 	rom ( name "ep128emu/roms/tvc22_ext.rom" size 8192 crc 05E1C3A8 md5 5ce95a26ceed5bec73995d83568da9cf sha1 abf119cf947ea32defd08b29a8a25d75f6bd4987 )
@@ -613,6 +693,24 @@ game (
 
 	comment "Vircon32"
 	rom ( name Vircon32Bios.v32 size 1073060 crc D4F7327D md5 73f04397cbb2dafcf2047b19a856153a sha1 67ddbcd018f03ed74b6e013074d92cc5f1f51c80 )
+
+	comment "VM Labs - NUON"
+	rom ( name "nuance/bios.cof" size 23938 crc 8C8F2AB4 md5 23bf80c259f182f582beeb368aba98f5 sha1 515a3d9a9e43b7902d161ba27bf67aecee922e41 )
+	rom ( name "nuance/minibios.cof" size 7873 crc D9C10DCD md5 1abc7f6265b82742154be881cff2cd3f sha1 5265dbc871ada59dbd384104c578d807438af4c7 )
+	rom ( name "nuance/minibiosX.cof" size 7873 crc CA21B8BA md5 ceb37f4e78c1f396b49bb6372c83fd7c sha1 e45a96ce18486573c4d30efbc01658ce1ff8cd55 )
+
+	comment "Wenquxing"
+	rom ( name "WQXEmu/cc800/cc800.fls" size 524288 crc C8222D12 md5 0c34182b12cacb4bcc06489a25f81839 sha1 6f1e7f88a8d38cece76a6b27d38d8be537ea5f16 )
+	rom ( name "WQXEmu/cc800/obj.bin" size 16777216 crc FFB5B31E md5 f102130d7bd8cbf5d184d7837da1809a sha1 83f2bdc9278aa09aee90aa8842ab7bcc37701c57 )
+	rom ( name "WQXEmu/nc1020/nc1020.fls" size 1048576 crc B93C04DC md5 16193afa032ef28b09abdca2399327c9 sha1 a5124a6873f5803f380103a40855c0f56a25bbe4 )
+	rom ( name "WQXEmu/nc1020/obj_lu.bin" size 25165824 crc 9549ABA7 md5 ee82e3c9127bc65be33d8b313bc12eae sha1 64b8a315ecbc420ae594ccced43498392988669e )
+	rom ( name "WQXEmu/nc2000/nc2000.nand" size 34603008 crc ADFB1C0A md5 d884fb93c79402e2f78162132e706400 sha1 3dbadf2933c2caced96cedd331adaae6f6de97a4 )
+	rom ( name "WQXEmu/nc2000/nc2000.nand0" size 33792 crc 5A57AEF5 md5 96b23f31554d45edc91026f8750b3bc8 sha1 50ac3b08240ea86e4d83104e296238638bfb35fc )
+	rom ( name "WQXEmu/nc2000/nc2000.nor" size 524288 crc 91E685AA md5 7a40d35953868f8d74abdb9abbaede10 sha1 9c402c01bf06f486604e93edfd948b7599d6a787 )
+	rom ( name "WQXEmu/nc3000/nc3000.nand" size 69206016 crc 2304793D md5 cd427c68cb734579116616580f44cd02 sha1 94c7593c2094ce755a01eba866c0b7f5960c0be0 )
+	rom ( name "WQXEmu/nc3000/nc3000.nand0" size 33792 crc FD7015FF md5 b62b5d1f2d8f0ce2a798a4e826bc1502 sha1 a6fdab5bf0b54a2576097757c7fae3b2cb71ea5a )
+	rom ( name "WQXEmu/nc3000/nc3000.nor" size 1048576 crc 81A2BADA md5 8787082e64b7caec6ef29a251eb07f04 sha1 81b0343daafc4cccd129cf7b12407cd0ad47cf3a )
+	rom ( name "WQXEmu/pc1000/pc1000.rom" size 12582912 crc 4A12EF5D md5 8f777af9854fa323c3d08248de39b7c1 sha1 0acf61e559cd6aa288c5a638b65fe9c81ddadd60 )
 
 	comment "Wolfenstein 3D"
 	rom ( name ecwolf.pk3 size 178755 crc 26DC3FBA md5 c011b428819eea4a80b455c245a5a04d sha1 9259b87edfe9b9f6d0749788a75a6ccf158f50aa )
