@@ -76,7 +76,7 @@ If other `Atari - 2600.dat` files exist in the repository and contain further me
 
 ### Fields With Multiple Values
 
-Separate multiple values in one field with ` / ` (a slash with a space on each side), e.g. `developer "Capcom / Arika"` or `region "Japan / Europe"`. RetroArch splits only on ` / `, so a slash or comma inside a name stays part of it: `developer "Bally/Sente"`, `developer "Nintendo Co., Ltd."` and `franchise "Ranma 1/2"` are each one value.
+Separate multiple values in one field with `, ` (a slash with a space on each side), e.g. `developer "Capcom, Arika"` or `region "Japan, Europe"`. RetroArch splits only on `, `, so a slash or comma inside a name stays part of it: `developer "Bally/Sente"`, `developer "Nintendo Co., Ltd."` and `franchise "Ranma 1/2"` are each one value.
 
 Fields that take multiple values: `developer`, `publisher`, `genre`, `category`, `language`, `region`, `franchise`, `tags`, `score`, `media`, `controls`, `artstyle`, `gameplay`, `narrative`, `pacing`, `perspective`, `setting`, `visual` and `vehicular`. A field holds one name per value, so write a series known by several names under one of them, not as a list.
 
