@@ -31,12 +31,13 @@ The non-exhaustive list below serves as a guide to various folders in the reposi
 - [`dat`](dat) Customized DAT files maintained by the libretro team, including:
   - Subset data coverage for games or variants that do/did not have contemporary documentation by upstream database groups, e.g. Virtual Console variants of SNES games, fan translations of NEC PC-98 games, and a superceded squib for PSP Minis.
   - Game data for monolithic non-generalized cores, e.g. Cave Story, Doom, Quake, etc.
-  - Data adapted from upstream sources that cover a relatively small number of systems and can therefore can be housed together in a single repository folder without conflict, e.g. DOS, ScummVM, and GameTDB coverage of GameCube and Wii data.  (Though many dats from upstream groups reside in [`metadat`](metadat).)
+  - Data adapted from upstream sources that cover a relatively small number of systems and can therefore can be housed together in a single repository folder without conflict, e.g. DOS and ScummVM.  (Though many dats from upstream groups reside in [`metadat`](metadat).)
 - [`metadat`](metadat) Several principal third-party DATs (e.g. No-Intro, Redump, MAME, TOSEC) that each cover a large number of systems and therefore require their own folders in the repository, plus various collections of metadata (some of which may be deprecated). Examples:
   - [`bbfc`](metadat/bbfc) British Board of Film Classification's ratings for age-appropriateness.
   - [`elspa`](metadat/elspa) Age-appropriateness/content ratings from the Entertainment and Leisure Software Publishers Association aka the Association for UK Interactive Entertainment ("Ukie").
   - [`fbneo-split`](metadat/fbneo-split) Includes an XML database (sourced from Logiqx's DTD ROM Management) for special use in arcade ROM scanning: it must be manually selected by the user when running a Manual Scan, it defines the component files within each ROM archive, and is not part of the `.rdb` compile. Also contains a typical `.dat`.
   - [`mame`](metadat/mame) Similar to `fbneo-split` above.
+  - [`gametdb`](metadat/gametdb) Import from [GameTDB](https://www.gametdb.com/) for GameCube, Wii, Wii U, DS, 3DS, Switch and PlayStation 3. Has the lowest [precedence](#precedence), so it only adds what the other databases don't have.
   - [`hacks`](metadat/hacks) Data for modified (or "hacked") versions of commercially released games.  Many of these data are set by direct manual commits on the Libretro Github.
   - [`homebrew`](metadat/homebrew) Data for non-officially-published games created by independent creators/programmers.
   - [`libretro-dats`](metadat/libretro-dats) Ad hoc databases for items that were/are not covered by upstream database groups. Currently includes fan translations of SNES games, and an additional FDS dat that may be redundant with other sources.
@@ -167,11 +168,11 @@ Many source databases are in use as listed below.  The table focusses on the 3rd
 |Nintendo - Game Boy|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Nintendo - Game Boy Advance|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Nintendo - Game Boy Color|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
-|Nintendo - GameCube|[GameTDB](http://www.gametdb.com/) > [Redump](http://redump.org) > [TOSEC](https://www.tosecdev.org/)|[libretro-database-gametdb](https://github.com/RobLoach/libretro-database-gametdb) [libretro-dats](https://github.com/robloach/libretro-dats)|
-|Nintendo - Nintendo 3DS|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
+|Nintendo - GameCube|[Redump](http://redump.org) > [TOSEC](https://www.tosecdev.org/) > [GameTDB](http://www.gametdb.com/)|[libretro-dats](https://github.com/robloach/libretro-dats) [libretro-database-gametdb](https://github.com/RobLoach/libretro-database-gametdb)|
+|Nintendo - Nintendo 3DS|[No-Intro](http://datomatic.no-intro.org) > [GameTDB](http://www.gametdb.com/)|[libretro-dats](https://github.com/robloach/libretro-dats) [libretro-database-gametdb](https://github.com/RobLoach/libretro-database-gametdb)|
 |Nintendo - Nintendo 64|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Nintendo - Nintendo 64 DD|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
-|Nintendo - Nintendo DS|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
+|Nintendo - Nintendo DS|[No-Intro](http://datomatic.no-intro.org) > [GameTDB](http://www.gametdb.com/)|[libretro-dats](https://github.com/robloach/libretro-dats) [libretro-database-gametdb](https://github.com/RobLoach/libretro-database-gametdb)|
 |Nintendo - Nintendo DSi|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Nintendo - Nintendo Entertainment System|[No-Intro](http://datomatic.no-intro.org) (iNES 1.0 headered, NES 2.0 headered, headerless)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Nintendo - Pokemon Mini|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
@@ -179,8 +180,8 @@ Many source databases are in use as listed below.  The table focusses on the 3rd
 |Nintendo - Sufami Turbo|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Nintendo - Super Nintendo Entertainment System|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Nintendo - Virtual Boy|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
-|Nintendo - Wii|[GameTDB](http://www.gametdb.com/) > [Redump](http://redump.org)|[libretro-database-gametdb](https://github.com/RobLoach/libretro-database-gametdb) [libretro-dats](https://github.com/robloach/libretro-dats)|
-|Nintendo - Wii (Digital)|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
+|Nintendo - Wii|[Redump](http://redump.org) > [GameTDB](http://www.gametdb.com/)|[libretro-dats](https://github.com/robloach/libretro-dats) [libretro-database-gametdb](https://github.com/RobLoach/libretro-database-gametdb)|
+|Nintendo - Wii (Digital)|[No-Intro](http://datomatic.no-intro.org) > [GameTDB](http://www.gametdb.com/)|[libretro-dats](https://github.com/robloach/libretro-dats) [libretro-database-gametdb](https://github.com/RobLoach/libretro-database-gametdb)|
 |Philips - CD-i|[Redump](http://redump.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Phillips - Videopac+|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |PuzzleScript| |
@@ -209,7 +210,7 @@ Many source databases are in use as listed below.  The table focusses on the 3rd
 |SNK - Neo Geo Pocket Color|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Sony - PlayStation|[Redump](http://redump.org) > [TOSEC](https://www.tosecdev.org/)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Sony - PlayStation 2|[Redump](http://redump.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
-|Sony - PlayStation 3|[GameTDB](http://www.gametdb.com/) > [Redump](http://redump.org) (Note: there is no libretro emulator)|[libretro-database-gametdb](https://github.com/RobLoach/libretro-database-gametdb) [libretro-dats](https://github.com/robloach/libretro-dats)|
+|Sony - PlayStation 3|[Redump](http://redump.org) > [GameTDB](http://www.gametdb.com/) (Note: there is no libretro emulator)|[libretro-dats](https://github.com/robloach/libretro-dats) [libretro-database-gametdb](https://github.com/RobLoach/libretro-database-gametdb)|
 |Sony - PlayStation 3 (PSN)|[No-Intro](http://datomatic.no-intro.org) (Note: there is no libretro emulator)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Sony - PlayStation Portable|[No-Intro](http://datomatic.no-intro.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
 |Sony - PlayStation Portable (PSN)|[No-Intro](http://datomatic.no-intro.org) > [Redump](http://redump.org)|[libretro-dats](https://github.com/robloach/libretro-dats)|
