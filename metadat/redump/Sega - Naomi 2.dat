@@ -1,7 +1,7 @@
 clrmamepro (
 	name "Sega - Naomi 2"
 	description "Sega - Naomi 2"
-	version "2026.11.14"
+	version "2026.12.28"
 	extensions "bin"
 	homepage "http://github.com/robloach/libretro-dats"
 )
@@ -38,16 +38,25 @@ game (
 	rom ( name "Initial D Version 3 for Cycraft (World) (Rev B) (Track 3).bin" size 1185760800 crc F084FC6E md5 1962987454257CCE51773A37BB4E32E2 sha1 6D9763C54447E91736269A53CBA95F746DCE7D45 serial "GDS-0039B" )
 )
 game (
-	name "Virtua Fighter 4 (Japan) (Rev B)"
-	region "Japan"
-	serial "GDS-0012B"
-	rom ( name "Virtua Fighter 4 (Japan) (Rev B) (Track 3).bin" size 1185760800 crc E3ECE4F3 md5 00BC22BDD28F5A1B918B3A725BE66AD1 sha1 AE638866222669C1F67094AA0B3BE0F1AC75A0ED serial "GDS-0012B" )
+	name "Virtua Fighter 4 (World) (En,Ja)"
+	region "World"
+	language "English / Japanese"
+	serial "GDS-0012"
+	rom ( name "Virtua Fighter 4 (World) (En,Ja) (Track 3).bin" size 1185760800 crc CF988C1F md5 F6529C7C7C81A11173B534C88CD895E4 sha1 0509B9661B3D38488D8F1186EC7197CD908889EB serial "GDS-0012" )
 )
 game (
-	name "Virtua Fighter 4 (Japan) (Rev C)"
-	region "Japan"
+	name "Virtua Fighter 4 (World) (En,Ja) (Rev B)"
+	region "World"
+	language "English / Japanese"
+	serial "GDS-0012B"
+	rom ( name "Virtua Fighter 4 (World) (En,Ja) (Rev B) (Track 3).bin" size 1185760800 crc E3ECE4F3 md5 00BC22BDD28F5A1B918B3A725BE66AD1 sha1 AE638866222669C1F67094AA0B3BE0F1AC75A0ED serial "GDS-0012B" )
+)
+game (
+	name "Virtua Fighter 4 (World) (En,Ja) (Rev C)"
+	region "World"
+	language "English / Japanese"
 	serial "GDS-0012C"
-	rom ( name "Virtua Fighter 4 (Japan) (Rev C) (Track 3).bin" size 1185760800 crc 9DA675CD md5 83EC1EAF9C858D9DA11C62511B525633 sha1 0097FB60750E61896F7B326EEDEFFEF4C1086CA1 serial "GDS-0012C" )
+	rom ( name "Virtua Fighter 4 (World) (En,Ja) (Rev C) (Track 3).bin" size 1185760800 crc 9DA675CD md5 83EC1EAF9C858D9DA11C62511B525633 sha1 0097FB60750E61896F7B326EEDEFFEF4C1086CA1 serial "GDS-0012C" )
 )
 game (
 	name "Virtua Fighter 4 - Evolution (Japan) (Rev A)"
@@ -62,12 +71,6 @@ game (
 	rom ( name "Virtua Fighter 4 - Evolution (Japan) (Rev B) (Track 3).bin" size 1185760800 crc 34DD13EB md5 C32A5009EB11EEB5E48FAF23E31A0872 sha1 CAB3D4D6F1898769615214942523E424BA93CD9B serial "GDS-0024B" )
 )
 game (
-	name "Virtua Fighter 4 - Final Tuned (Japan) (Rev D)"
-	region "Japan"
-	serial "GDS-0036D"
-	rom ( name "Virtua Fighter 4 - Final Tuned (Japan) (Rev D) (Track 3).bin" size 1185760800 crc CDB731F6 md5 8665D36C46435DABF060851B909F692F sha1 C25346EB02016775A47F83BEE0F2B8058ECEAA28 serial "GDS-0036D" )
-)
-game (
 	name "Virtua Fighter 4 - Final Tuned (Japan) (Rev F)"
 	region "Japan"
 	serial "GDS-0036F"
@@ -78,6 +81,12 @@ game (
 	region "World"
 	serial "GDS-0036A"
 	rom ( name "Virtua Fighter 4 - Final Tuned (World) (Rev A) (Track 3).bin" size 1185760800 crc E4D4D491 md5 1883622BFB621146D73E789F2E160BBC sha1 52C4A4A22FF632DB93F87C01FE9EDAEC01EBD6DD serial "GDS-0036A" )
+)
+game (
+	name "Virtua Fighter 4 - Final Tuned (World) (Rev D)"
+	region "World"
+	serial "GDS-0036D"
+	rom ( name "Virtua Fighter 4 - Final Tuned (World) (Rev D) (Track 3).bin" size 1185760800 crc CDB731F6 md5 8665D36C46435DABF060851B909F692F sha1 C25346EB02016775A47F83BEE0F2B8058ECEAA28 serial "GDS-0036D" )
 )
 game (
 	name "Virtua Striker 3 (World) (En,Ja)"
